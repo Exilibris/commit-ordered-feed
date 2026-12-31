@@ -1,0 +1,24 @@
+{
+  "name": "commit-ordered-feed",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read a Postgres table as a feed without losing rows that commit late, and say who the feed is waiting for.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/demo.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "typescript": "^7.1.2"
+  }
+}
